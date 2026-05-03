@@ -1,0 +1,17 @@
+CorrelationId: eb46ba59-5a32-4b88-be75-70e387d2f926
+UTC DateTime: 05/03/2026 14:06:14
+
+The following files/folders have not been downloaded
+0. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/numpy/typing/tests/data/reveal
+1. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/numpy.libs
+2. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/numpy-2.4.4.dist-info
+3. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/pandas
+4. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/pandas.libs
+5. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/pandas-3.0.2.dist-info
+6. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/pip
+7. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/pip-25.3.dist-info
+8. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/python_dateutil-2.9.0.post0.dist-info
+9. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/six-1.17.0.dist-info
+10. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/tzdata
+11. Cruz_Lab6_NumpyPandas/venv/Lib/site-packages/tzdata-2026.1.dist-info
+12. Cruz_Lab6_NumpyPandas/venv/Scripts
